@@ -53,7 +53,7 @@ fun ContactBookScreen(modifier: Modifier = Modifier) {
         )
 
         ContactButton(
-            text = "📞 Позвонить",
+            text = "Позвонить",
             onClick = {
                 val intent = Intent(Intent.ACTION_DIAL).apply {
                     data = Uri.parse("tel:+74951234567")
@@ -63,7 +63,7 @@ fun ContactBookScreen(modifier: Modifier = Modifier) {
         )
 
         ContactButton(
-            text = "📧 Написать email",
+            text = "Написать email",
             onClick = {
                 val intent = Intent(Intent.ACTION_SENDTO).apply {
                     data = Uri.parse("mailto:contact@example.com")
@@ -74,7 +74,7 @@ fun ContactBookScreen(modifier: Modifier = Modifier) {
         )
 
         ContactButton(
-            text = "📍 Показать офис на карте",
+            text = "Показать офис на карте",
             onClick = {
                 val intent = Intent(Intent.ACTION_VIEW).apply {
                     data = Uri.parse("geo:60.0237,30.2289?q=Наш+офис")
@@ -84,7 +84,7 @@ fun ContactBookScreen(modifier: Modifier = Modifier) {
         )
 
         ContactButton(
-            text = "📤 Поделиться контактом",
+            text = "Поделиться контактом",
             onClick = {
                 val shareText = "Контакт: +7(495)123-45-67, contact@example.com"
                 val intent = Intent(Intent.ACTION_SEND).apply {
